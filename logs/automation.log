@@ -1,0 +1,48 @@
+14:01:46.770 [main] INFO  api.test.Booktest - *****token started to create*****
+14:01:51.439 [main] INFO  api.test.Booktest - *****Token generated*****
+14:01:51.456 [main] INFO  api.test.Booktest - *****started to create booking*****
+14:01:53.074 [main] INFO  api.test.Booktest - *****Booking created*****
+14:01:53.077 [main] INFO  api.test.Booktest - *****started to get single booking*****
+14:01:54.893 [main] INFO  api.test.Booktest - *****Single booking id displayed*****
+14:01:54.898 [main] INFO  api.test.Booktest - *****started to update booking*****
+14:01:57.044 [main] INFO  api.test.Booktest - *****Updating booking is completed*****
+14:01:57.061 [main] INFO  api.test.Booktest - *****started to update partial booking*****
+14:01:59.193 [main] INFO  api.test.Booktest - *****Partial updated booking completed*****
+14:01:59.197 [main] INFO  api.test.Booktest - *****started to get all booking*****
+14:02:01.048 [main] INFO  api.test.Booktest - *****Displayed all booking IDs*****
+14:12:38.209 [main] INFO  api.test.Booktest - *****token started to create*****
+14:12:41.828 [main] INFO  api.test.Booktest - *****Token generated*****
+14:12:41.834 [main] INFO  api.test.Booktest - *****started to create booking*****
+14:12:43.503 [main] INFO  api.test.Booktest - *****Booking created*****
+14:12:43.506 [main] INFO  api.test.Booktest - *****started to get single booking*****
+14:12:45.108 [main] INFO  api.test.Booktest - *****Single booking id displayed*****
+14:12:45.111 [main] INFO  api.test.Booktest - *****started to update booking*****
+14:12:46.674 [main] INFO  api.test.Booktest - *****Updating booking is completed*****
+14:12:46.676 [main] INFO  api.test.Booktest - *****started to update partial booking*****
+14:12:48.431 [main] INFO  api.test.Booktest - *****Partial updated booking completed*****
+14:12:48.432 [main] INFO  api.test.Booktest - *****started to get all booking*****
+14:12:50.070 [main] INFO  api.test.Booktest - *****Displayed all booking IDs*****
+15:10:59.126 [main] INFO  api.test.Booktest - *****token started to create*****
+15:11:04.437 [main] INFO  api.test.Booktest - *****Token generated*****
+15:11:04.464 [main] INFO  api.test.Booktest - *****started to create booking*****
+15:11:06.741 [main] INFO  api.test.Booktest - *****Booking created*****
+15:11:06.742 [main] INFO  api.test.Booktest - *****started to get single booking*****
+15:11:08.609 [main] INFO  api.test.Booktest - *****Single booking id displayed*****
+15:11:08.612 [main] INFO  api.test.Booktest - *****started to update booking*****
+15:11:10.689 [main] INFO  api.test.Booktest - *****Updating booking is completed*****
+15:11:10.691 [main] INFO  api.test.Booktest - *****started to update partial booking*****
+15:11:12.769 [main] INFO  api.test.Booktest - *****Partial updated booking completed*****
+15:11:12.771 [main] INFO  api.test.Booktest - *****started to get all booking*****
+15:11:14.527 [main] INFO  api.test.Booktest - *****Displayed all booking IDs*****
+15:12:06.578 [main] INFO  api.test.Booktest - *****token started to create*****
+15:12:11.291 [main] INFO  api.test.Booktest - *****Token generated*****
+15:12:11.310 [main] INFO  api.test.Booktest - *****started to create booking*****
+15:12:13.411 [main] INFO  api.test.Booktest - *****Booking created*****
+15:12:13.412 [main] INFO  api.test.Booktest - *****started to get single booking*****
+15:12:15.635 [main] INFO  api.test.Booktest - *****Single booking id displayed*****
+15:12:15.640 [main] INFO  api.test.Booktest - *****started to update booking*****
+15:12:18.045 [main] INFO  api.test.Booktest - *****Updating booking is completed*****
+15:12:18.048 [main] INFO  api.test.Booktest - *****started to update partial booking*****
+15:12:20.439 [main] INFO  api.test.Booktest - *****Partial updated booking completed*****
+15:12:20.443 [main] INFO  api.test.Booktest - *****started to get all booking*****
+15:12:22.523 [main] INFO  api.test.Booktest - *****Displayed all booking IDs*****
